@@ -1,0 +1,25 @@
+<Solution>
+  <Project Path="AbstractPractice/AbstractPractice.csproj" Id="ed95c3d5-616b-464d-8b95-52668d0a2d7b" />
+  <Project Path="Array_Prac1/Array_Prac1.csproj" />
+  <Project Path="AsyncAwait/AsyncAwait.csproj" Id="e9b2d308-57ec-43df-9c59-22959c3e4b3e" />
+  <Project Path="CollectionsPra/CollectionsPra.csproj" Id="67fcdd3e-83f0-4584-a561-d58c3cad95de" />
+  <Project Path="DelegateFuncAction/DelegateFuncAction.csproj" Id="7232a092-0ae6-4f94-8ff7-6be099aded53" />
+  <Project Path="DelegatesPrac/DelegatesPrac.csproj" Id="d14c9746-0762-4d2f-b559-7febc45317c2" />
+  <Project Path="Enum_Prac/Enum_Prac.csproj" Id="1a390d79-6c5f-4202-a453-6e244fc2ceb7" />
+  <Project Path="EventDelegates/EventDelegates.csproj" Id="7adbd7fd-28c2-4dc2-869f-f2c1d9e76f58" />
+  <Project Path="EventHandlerOrderManagement/EventHandlerOrderManagement.csproj" Id="70e639cc-1c7a-4d12-a470-ba5ab046dc5c" />
+  <Project Path="ExceptionE/ExceptionE.csproj" Id="166c81fa-49d4-4b17-ba81-4810fc5a8fbd" />
+  <Project Path="FileIOPrac/FileIOPrac.csproj" Id="70825ad1-3ce6-4d1c-8c7d-e911f141c0a2" />
+  <Project Path="FileStreamUsingByte/FileStreamUsingByte.csproj" Id="56481bf0-00da-48af-9ac4-987d7ab411cd" />
+  <Project Path="IEnumarable/IEnumarable.csproj" Id="31855d44-ab37-440b-9e96-b9efd624115f" />
+  <Project Path="InheritancePrac/InheritancePrac.csproj" Id="8e35e6c3-642d-4374-9a55-59a44c97844d" />
+  <Project Path="InterfacePrac/InterfacePrac.csproj" Id="5fc85516-6481-404a-998c-ede19699e5e3" />
+  <Project Path="LINQQueries/LINQQueries.csproj" Id="8d31dc8b-6ec5-45c4-91a2-7d5ab65b77d1" />
+  <Project Path="LOOPS_PRAC/LOOPS_PRAC.csproj" />
+  <Project Path="MdArrayPrac/MdArrayPrac.csproj" Id="baf5cddd-f8e7-4506-892f-46584a1964c4" />
+  <Project Path="MethodOverloading/MethodOverloading.csproj" Id="9752244e-a1c8-4939-bc35-9aa82fb2fa8a" />
+  <Project Path="OOPS_Prac1/OOPS_Prac1.csproj" />
+  <Project Path="PassByValues_Prac/PassByValues_Prac.csproj" Id="4f20340c-3dd1-4c89-b102-588c48bed296" />
+  <Project Path="Serialization/Serialization.csproj" Id="5efdcc9a-b2f4-48c5-9e53-28db86f4f147" />
+  <Project Path="Trainging_Prac1/Variabes_prac.csproj" />
+</Solution>
